@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='info.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,328;1,328&family=Slabo+13px&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StockSight</title>
+</head>
+<body>
+    <div id="phase1">
+        <h2><a href="{{ url_for('home') }}">Home</a></h2>
+        <h1 id="title">StockSight</h1>
+        <h1 id="track">Track</h1>
+        <div class="colored-strip"></div>
+        <div class="colored-strip_2"></div>
+        <div class="colored-strip_3"></div>
+        <div class="colored-strip_4"></div>
+        <div class="information">
+        <h1 id="displayTicker"></h1>
+        <h1 id="customization">Customize Your Analysis</h1>
+            <select id="price_type"required>
+                <option value="" disabled selected>Price Type</option>
+                <option value="open">Open</option>
+                <option value="close">Close</option>
+                <option value="low">Low</option>
+                <option value="high">High</option>
+            </select>
+            <select id="graph_type" required>
+                <option value='' disabled selected>Graph Type</option>
+                <option value='line'>Line</option>
+                <option value='candlestick'>Candlestick</option>
+                <option value='bar'>Bar</option>
+            </select>
+            <input id="starting_date"type="text" placeholder="e.g., 2024-01-01" required>
+            <input id="ending_date"type="text" placeholder="e.g., 2024-12-31" required>
+        </div>
+        <button id="submit-info">Enter</button> 
+    </div>
+
+    <script src="{{ url_for('static', filename='info.js') }}?"></script>
+
+</body>
+</html>

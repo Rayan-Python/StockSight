@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StockSight</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,328;1,328&family=Slabo+13px&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}?v=2">
+</head>
+<body>
+    <div class="colored-strip"></div>
+    <div class="colored-strip_2"></div>
+    <div class="colored-strip_3"></div>
+    <div class="colored-strip_4"></div>
+
+    <div class="benefits">
+        <li>
+            <ul>Real-Time graphs</ul>
+            <ul>Smart alerts before big decisions</ul>
+            <ul>AI-fueled feedback</ul>
+        </li>
+    </div>
+
+    <h1 id="title">StockSight</h1>
+    <h2>Track. Analyze. Decide.</h2>
+    <h2 id="now">Enter Ticker Symbol</h2>
+    <h2 id="begin"><strong>Start Tracking</strong></h2>
+
+    <div class="buttons_page1">
+        <input id="ticker_symbol" type="text" placeholder="e.g., AAPL, NVDA" required>
+        <button class="enter-button">Enter</button>
+    </div>
+
+    <p id="quote">Insight today, success tomorrow</p>
+    <p id="error" style="color:red;"></p>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='graph.css') }}?v={{ cache_buster }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,328;1,328&family=Slabo+13px&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StockSight</title>
+</head>
+
+<body>
+    <!-- save data from info.js for variable -->
+    <h2 id="index"><a href="{{ url_for('home') }}">Home</a></h2>
+    <h2 id="info"><a href="{{ url_for('info') }}">Back</a></h2>
+    <h1 id="title">StockSight</h1>
+    <h1 id="track">Analyze</h1>
+    <h1 id="response">OpenAI Summary</h1>
+    <span id="displayTicker"></span>
+    <div class="colored-strip"></div>
+    <div class="colored-strip_2">
+        <div id="ai-response"></div>
+    </div>
+
+    <div class="colored-strip_3"></div>
+    <div class="colored-strip_4"></div>
+
+    <h2>Stock Chart</h2>
+    <img 
+    id="stockChart" 
+    src="" 
+    alt="Loading stock chart..." 
+    >
+        
+
+
+    <script src="{{ url_for('static', filename='graph.js') }}?v={{ cache_buster }}"></script>
+
+</body>
+</html>
